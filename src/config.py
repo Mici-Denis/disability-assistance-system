@@ -16,9 +16,11 @@ DIST_START = 300     # distanta de pornire in simulare
 DIST_STEP = 10       # cat se schimba la o apasare de tasta
 
 # --- Semafor (HSV, OpenCV: H 0-179, S si V 0-255) ---
-LIGHT_MIN_FRACTION = 0.015   # cat din cutie trebuie sa fie "aprins" ca sa conteze
-LIGHT_MIN_S = 100
-LIGHT_MIN_V = 150
+LIGHT_MIN_FRACTION = 0.01    # cat din cutie trebuie sa fie "aprins" ca sa conteze
+LIGHT_MIN_S = 90
+LIGHT_MIN_V = 210
+RED_H_LOW, RED_H_HIGH = 12, 165      # rosu: H <= LOW sau H >= HIGH
+GREEN_H_LOW, GREEN_H_HIGH = 35, 100  # verde: intre LOW si HIGH
 
 # --- Voce ---
 VOICE_COOLDOWN_S = 5.0       # nu repeta acelasi mesaj mai des de atat
